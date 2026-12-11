@@ -33,3 +33,10 @@ Lucow가 매일 발행한 시장 메모를 **검색되는 카드 아카이브**�
 ## 기술
 
 의존성 0 · 빌드 도구 0. 정적 파일만으로 동작하며 GitHub Pages에서 그대로 서빙됩니다.
+
+## 배포
+
+- GitHub Pages, 게시 브랜치 `gh-pages` (root) · `build_type: legacy` · HTTPS 적용
+- `main`에는 같은 내용이 들어 있습니다. Pages API 설정 변경 권한이 없어 **`gh-pages` 브랜치 push로 갱신**합니다.
+- 갱신 순서: 원본 `repos/lucow-hub`에서 `python3 library/build.py` → `check.py` · `test_js.py` 실패 0 확인 → 산출물(`index.html`·`styles.css`·`app.js`·`data/`·`assets/`)을 이 저장소에 복사 → `main`·`gh-pages` 두 브랜치에 push.
+- 올리지 않는 것: `drafts/`(초안) · `ready/`·`work/` 내부 경로 · 개인정보.
