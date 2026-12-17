@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-17 07:30",
- "today": "2026-12-17",
+ "built_at": "2026-12-18 07:20",
+ "today": "2026-12-18",
  "recent_days": 30,
  "categories": [
   "시장",
@@ -9,13 +9,162 @@
   "데이터"
  ],
  "counts": {
-  "시장": 9,
+  "시장": 10,
   "AI·테크": 4,
   "K-뷰티": 0,
   "데이터": 0
  },
- "total": 13,
+ "total": 14,
  "entries": [
+  {
+   "date": "2026-12-18",
+   "slug": "2026-12-18-엔비디아-11-75-급반등-마이크론-636-1억-달러에도-시간외-하락",
+   "title": "엔비디아 11.75% 급반등, 마이크론 636.1억 달러에도 시간외 하락",
+   "category": "시장",
+   "pattern": "C",
+   "summary": [
+    "엔비디아가 12월 17일 11.75% 오른 137.77달러에 마감했습니다.",
+    "10월 고점 대비 48% 빠졌던 종목이 하루 만에 되돌아왔습니다."
+   ],
+   "before": [
+    "반도체가 급락했다가 하루 오르면 반등은 끝난 것으로 본다",
+    "실적이 예상을 넘으면 주가는 오른다"
+   ],
+   "after": [
+    "나스닥 +4.14%·엔비디아 +11.75% — 앤트로픽의 170억 달러 칩 구매 대출 협상이 재료였다",
+    "마이크론은 매출 636.1억 달러로 예상을 넘었는데도 시간외 5.39% 하락 — 선반영과 메모리 공급 과잉 경계론"
+   ],
+   "one_action": "보유 반도체 종목의 실적 발표일과 분기 가이던스를 오늘 5분만 확인해 보세요.",
+   "checks": [
+    {
+     "when": "12/18 15:30 KST",
+     "what": "일본은행 총재 회견"
+    },
+    {
+     "when": "12/19 06:00 KST",
+     "what": "미장 마감 (12/18 옵션 동시 만기)"
+    },
+    {
+     "when": "12/23 22:30 KST",
+     "what": "미국 11월 PCE"
+    }
+   ],
+   "faq": [
+    {
+     "q": "170억 달러 딜이 왜 엔비디아에 호재인가요?",
+     "a": "칩 구매 자금이 확보되면 매출 인식이 앞당겨집니다. 다만 대출이 최종 확정되기 전까지는 조건부입니다."
+    },
+    {
+     "q": "마이크론 실적이 예상을 넘었는데 왜 주가는 떨어졌나요?",
+     "a": "정규장에서 7.24% 선반영됐고, 시간외에는 메모리 공급 과잉 경계론이 나왔습니다. 다만 다음 분기 가이던스는 컨센서스를 넘었습니다."
+    }
+   ],
+   "source_line": "AP·로이터·야후 파이낸스 12/17 / 마이크론 보도자료 12/17 / 미 재무부 일별 수익률 12/17 / 미 상원 은행위 12/17 / 연합뉴스·뉴스1 12/18",
+   "sources": [
+    {
+     "item": "다우존스",
+     "value": "48,973.79 (+1,057.37p, +2.21%)",
+     "when": "12/17 16:00 ET 정규장 마감",
+     "status": "완료",
+     "institution": "MarketWatch",
+     "url": "https://www.marketwatch.com/story/u-s-stocks-surge-as-ai-optimism-rekindles-e73e6852"
+    },
+    {
+     "item": "필라델피아 반도체(SOX)",
+     "value": "10,180.06 (+8.65%, 이틀 +15.2%)",
+     "when": "12/17 정규장 마감",
+     "status": "완료",
+     "institution": "뉴스",
+     "url": "https://www.fnnews.com/news/202612180637095204"
+    },
+    {
+     "item": "엔비디아(NVDA)",
+     "value": "137.77달러 (+14.49달러, +11.75%)",
+     "when": "12/17 16:00 ET 정규장 마감",
+     "status": "완료",
+     "institution": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+    },
+    {
+     "item": "마이크론 FY27 1분기 매출",
+     "value": "636.13억 달러 (예상 621.6억 상회, 전년비 +366%)",
+     "when": "12/17 16:01 ET 발표 (12/18 06:01 KST)",
+     "status": "완료",
+     "institution": "Micron IR",
+     "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+    },
+    {
+     "item": "마이크론 조정 EPS",
+     "value": "39.93달러 (예상 38.44달러)",
+     "when": "12/17 16:01 ET",
+     "status": "완료",
+     "institution": "stockanalysis",
+     "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
+    },
+    {
+     "item": "미 10년물 국채금리",
+     "value": "4.99% (12/16 4.90%, +0.09%p)",
+     "when": "12/17 미 재무부 일별 종가",
+     "status": "완료",
+     "institution": "미 재무부 일별 수익률",
+     "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+     "item": "앤트로픽 칩 구매 대출",
+     "value": "170억 달러(약 22조 8,200억 원) · 블랙스톤·아폴로·골드만삭스",
+     "when": "12/16 보도 (12/17 05:15 KST 갱신)",
+     "status": "완료",
+     "institution": "Reuters",
+     "url": "https://www.investing.com/news/stock-market-news/anthropic-in-talks-to-buy-17-bln-nvidia-chips-bloomberg-5091645"
+    },
+    {
+     "item": "러트닉 상원 은행위 청문회",
+     "value": "12/17 09:00 ET (23:00 KST) · 대중 수출통제 옹호",
+     "when": "12/17",
+     "status": "완료",
+     "institution": "미 상원 은행위",
+     "url": "https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/"
+    }
+   ],
+   "tags": [
+    "엔비디아",
+    "마이크론",
+    "앤트로픽",
+    "AI칩",
+    "순환금융",
+    "수출통제",
+    "러트닉",
+    "마이크론실적",
+    "반도체",
+    "나스닥",
+    "미국채10년물",
+    "금리",
+    "필라델피아반도체",
+    "시장메모",
+    "루코우"
+   ],
+   "cards": [
+    "assets/cards/2026-12-18-01.jpg",
+    "assets/cards/2026-12-18-02.jpg",
+    "assets/cards/2026-12-18-03.jpg",
+    "assets/cards/2026-12-18-04.jpg",
+    "assets/cards/2026-12-18-05.jpg"
+   ],
+   "captions": [
+    "카드 1 — 엔비디아 11.75% 반등의 재료(Yahoo Finance 12/17 미장 캡처)",
+    "카드 2 — 반등 지표 네 줄: 나스닥 +4.14%·엔비디아 +11.75%·마이크론 +7.24%·10년물 4.99%",
+    "카드 3 — 대출이 붙으면 칩이 팔린다(아폴로·블랙스톤→앤트로픽→엔비디아)",
+    "카드 4 — 반등 지속 조건 3 vs 경계 변수 3",
+    "카드 5 — 이번 주 체크 3: 일본은행 회견·미장 마감·미 11월 PCE"
+   ],
+   "evidence": {
+    "image": "assets/evidence/2026-12-18-3cfc54.png",
+    "caption": "Yahoo Finance 12/17 미장 — NVDA 137.77 (+11.75%) at close",
+    "source": "Yahoo Finance (2026.12.17 16:00 ET)",
+    "highlight": "137.77 +11.75%"
+   },
+   "recent": true
+  },
   {
    "date": "2026-12-17",
    "slug": "2026-12-17-마이크론-85억-달러-계약에도-금리-4-895-가-남긴-숙제",
@@ -23,9 +172,8 @@
    "category": "시장",
    "pattern": "B",
    "summary": [
-    "애플은 마이크론과 미국 내 메모리 85억 달러(약 11조 5,300억 원) 계약을 맺었고, 마이크론은 7.87% 오른 801.79달러로 마감했습니다.",
-    "같은 날 오픈AI는 52억 달러 신용한도 확대에 은행들이 난색을 보였고, 2026년 현금 소진 전망은 450억 달러로 올랐습니다.",
-    "미 10년물은 12/16 15:23 ET 4.895%까지 오르며 실물 계약과 차입의 조달 조건을 갈랐습니다."
+    "애플이 마이크론과 미국 내 메모리 반도체 구매 계약 85억 달러(약 11조 5,300억 원)를 맺었습니다.",
+    "마이크론은 7.87% 오른 801.79달러에 마감했습니다."
    ],
    "before": [
     "AI 반도체가 오르면 AI 관련 기업은 다 같이 좋아진다",
@@ -38,16 +186,16 @@
    "one_action": "보유 종목의 CDS나 회사채 금리 1년 변화율을 오늘 5분만 확인해 보세요.",
    "checks": [
     {
-     "when": "12/17 23:00",
-     "what": "러트닉 상무장관 상원 증언(대중국 수출 통제)"
+     "when": "",
+     "what": "12/17 밤 23:00 러트닉 상무장관 상원 증언"
     },
     {
-     "when": "12/18 06:00",
-     "what": "마이크론 실적과 가이던스(예상 매출 620억 달러)"
+     "when": "",
+     "what": "12/18 새벽 06:00 마이크론 실적과 가이던스(예상 매출 620억 달러)"
     },
     {
-     "when": "12/18 낮",
-     "what": "일본은행 금리 결정"
+     "when": "",
+     "what": "12/18 낮 일본은행 금리 결정"
     }
    ],
    "faq": [
@@ -57,7 +205,7 @@
     },
     {
      "q": "금리가 4.895%면 AI 투자가 멈추나요?",
-     "a": "실물 계약은 진행되고 차입 의존 기업은 늦춰집니다. 등급과 담보에 따라 속도가 갈립니다."
+     "a": "실물 계약은 진행되고, 차입 의존 기업은 늦춰집니다. 등급과 담보에 따라 속도가 갈립니다."
     }
    ],
    "source_line": "연합뉴스·CNBC 12/16 / 로이터·디인포메이션 12/16~17 / LSEG·CNBC-TV18·뉴스1 12/16 / 마이크론 보도자료 12/16 / 뉴욕주 법무장관 발표 12/16",
