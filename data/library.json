@@ -1,6 +1,6 @@
 {
- "built_at": "2026-12-18 07:20",
- "today": "2026-12-18",
+ "built_at": "2026-12-19 07:14",
+ "today": "2026-12-19",
  "recent_days": 30,
  "categories": [
   "시장",
@@ -10,12 +10,145 @@
  ],
  "counts": {
   "시장": 10,
-  "AI·테크": 4,
+  "AI·테크": 5,
   "K-뷰티": 0,
   "데이터": 0
  },
- "total": 14,
+ "total": 15,
  "entries": [
+  {
+   "date": "2026-12-19",
+   "slug": "2026-12-19-월-0로-AI-직원-4명-만들기-구독료-대신-로컬-분업",
+   "title": "월 $0로 AI 직원 4명 만들기, 구독료 대신 로컬 분업",
+   "category": "AI·테크",
+   "pattern": "D",
+   "summary": [
+    "결론부터 쓰면 구독료는 $0로 만들 수 있습니다.",
+    "대신 API 호출 실비가 남습니다."
+   ],
+   "before": [
+    "AI 직원을 쓰려면 월 20~200달러 구독부터",
+    "한 도구에 다 맡기면 편하다"
+   ],
+   "after": [
+    "구독료는 $0 — 남는 건 클라우드 모델 실비뿐",
+    "역할을 넷으로 나누면 승인 게이트도 봇마다 따로 건다"
+   ],
+   "one_action": "오늘 5분만 써서 제미나이 에이전트에서 이번 주 일정 브리핑을 켜 보세요.",
+   "checks": [
+    {
+     "when": "",
+     "what": "12/19 제미나이 에이전트 무료 계정 연결"
+    },
+    {
+     "when": "",
+     "what": "12/19 OpenBot 로컬 설치와 승인 게이트 확인"
+    },
+    {
+     "when": "",
+     "what": "12/20 로컬 모델(올라마) 연결해 반복 작업 1개 자동화"
+    }
+   ],
+   "faq": [
+    {
+     "q": "정말 $0로 쓸 수 있나요?",
+     "a": "소프트웨어와 기본 플랜은 $0입니다. 클라우드 모델을 부르면 실비가 나가고, 제미나이 라이브 기준 60분 3.08달러 수준입니다."
+    },
+    {
+     "q": "회사 계정으로 써도 되나요?",
+     "a": "봇별로 계정과 권한을 분리하는 전제에서 가능합니다. 결제·삭제 권한은 사람이 승인하는 구조를 먼저 만드세요."
+    }
+   ],
+   "source_line": "구글 제미나이 에이전트 발표 12/15~16 / open.bot 요금 페이지 12/17 / OpenBot GitHub 저장소 / Opensky·Freefall 저장소 12/17~18",
+   "sources": [
+    {
+     "item": "제미나이 에이전트 출시",
+     "value": "12/15 발표 · 12/16 한국 포함 4개국(미·캐·호주) 순차 무료",
+     "when": "2026-12-16 15:31 KST 보도",
+     "status": "완료",
+     "institution": "머니투데이",
+     "url": "https://www.mt.co.kr/tech/2026/12/16/2026121615183933687"
+    },
+    {
+     "item": "OpenBot Free 요금",
+     "value": "$0 · 노트북 Always free · OpenBot Cloud 첫 500건 완료 무료",
+     "when": "2026-12-17 GA 공개 · 2026-12-19 07:02 KST 조회",
+     "status": "완료",
+     "institution": "open.bot",
+     "url": "https://open.bot/pricing"
+    },
+    {
+     "item": "OpenBot 저장소",
+     "value": "GitHub 16,299 Stars · 2,061 Forks",
+     "when": "2026-12-17",
+     "status": "완료",
+     "institution": "GitHub CopilotKit",
+     "url": "https://github.com/CopilotKit/OpenBot"
+    },
+    {
+     "item": "Opensky 0.8.0",
+     "value": "MIT 라이선스 데스크톱 에이전트 · Windows 관리자 권한 창 제어 불가",
+     "when": "2026-12-17 03:11 KST 게시",
+     "status": "완료",
+     "institution": "gitlog(Hacker News)",
+     "url": "https://gitlog.kr/i/p2i02"
+    },
+    {
+     "item": "Freefall",
+     "value": "MIT 오픈소스 · GitHub 25.3K Stars · macOS 14+ 네이티브",
+     "when": "2026-12-17~18",
+     "status": "완료",
+     "institution": "AI Wire",
+     "url": "https://aiwire.kr/open-source/freefall"
+    },
+    {
+     "item": "OpenAI plugins · Google gemini-skills",
+     "value": "공식 스킬·플러그인 스키마 표준 저장소(완제품 아님)",
+     "when": "2026-12-18",
+     "status": "완료",
+     "institution": "Mock Tech Scout",
+     "url": "https://mock.co.kr/public/tech-scout/2026-12-18-tech-scout"
+    }
+   ],
+   "tags": [
+    "AI에이전트",
+    "AI직원",
+    "제미나이에이전트",
+    "OpenBot",
+    "Freefall",
+    "Opensky",
+    "오픈소스",
+    "MIT라이선스",
+    "로컬모델",
+    "올라마",
+    "MCP",
+    "API비용",
+    "자동화",
+    "시장메모",
+    "루코우"
+   ],
+   "cards": [
+    "assets/cards/2026-12-19-01.jpg",
+    "assets/cards/2026-12-19-02.jpg",
+    "assets/cards/2026-12-19-03.jpg",
+    "assets/cards/2026-12-19-04.jpg",
+    "assets/cards/2026-12-19-05.jpg"
+   ],
+   "captions": [
+    "카드 1 — OpenBot 공식 요금표(open.bot/pricing): 로컬 $0·클라우드 첫 500건 무료·Team $5·MIT 라이선스",
+    "카드 2 — AI 직원 4명 분업: 비서(제미나이)→실무(OpenBot)→화면·스킬(Freefall·Opensky · $0)",
+    "카드 3 — 무료 도구 4종 비교: 제미나이 에이전트·OpenBot·Freefall·Opensky·OpenAI·Google 스킬",
+    "카드 4 — 무료 구간 3 vs 숨은 비용 3(클라우드 실비·관리자 권한 차단·결제·삭제 승인)",
+    "카드 5 — 오늘 세팅 체크 3: 제미나이 계정 연결·OpenBot 설치·승인·올라마로 반복 작업 1개"
+   ],
+   "evidence": {
+    "image": "assets/evidence/2026-12-19-6169a4.png",
+    "caption": "OpenBot 공식 요금표 — Free $0 · 클라우드 첫 500건 무료 · Team $5 · MIT 라이선스",
+    "source": "open.bot/pricing (2026.12.19 조회)",
+    "highlight": "로컬 $0 · 500건 무료 · MIT"
+   },
+   "recent": true
+  },
   {
    "date": "2026-12-18",
    "slug": "2026-12-18-엔비디아-11-75-급반등-마이크론-636-1억-달러에도-시간외-하락",
@@ -209,56 +342,7 @@
     }
    ],
    "source_line": "연합뉴스·CNBC 12/16 / 로이터·디인포메이션 12/16~17 / LSEG·CNBC-TV18·뉴스1 12/16 / 마이크론 보도자료 12/16 / 뉴욕주 법무장관 발표 12/16",
-   "sources": [
-    {
-     "item": "애플-마이크론 계약",
-     "value": "85억 달러(약 11조 5,300억 원)",
-     "when": "마이크론 보도자료 12/16 / CNBC 12/16",
-     "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx"
-    },
-    {
-     "item": "마이크론(MU) 종가",
-     "value": "801.79달러 (+7.87%)",
-     "when": "12/16 정규장 마감",
-     "url": ""
-    },
-    {
-     "item": "필라델피아 반도체(SOX)",
-     "value": "9,369.93 (+5.99%)",
-     "when": "12/16 마감",
-     "url": ""
-    },
-    {
-     "item": "SOXL 종가",
-     "value": "35.96달러 (+19.31%)",
-     "when": "12/16 마감",
-     "url": "https://stockanalysis.com/etf/soxl/history/"
-    },
-    {
-     "item": "오픈AI 신용한도·현금 소진",
-     "value": "52억 달러 확대 난색 · 2026년 소진 전망 450억 달러",
-     "when": "로이터·디인포메이션 12/16",
-     "url": ""
-    },
-    {
-     "item": "오라클·소프트뱅크 CDS",
-     "value": "373bp(+162%) · 605bp(+109%)",
-     "when": "LSEG 12/16",
-     "url": ""
-    },
-    {
-     "item": "미 10년물 금리",
-     "value": "4.895% (12/16 15:23 ET) · 재무부 일별 종가 4.90%",
-     "when": "뉴스1·CNBC 12/17 05:27",
-     "url": "https://www.news1.kr/world/international-economy/6389516"
-    },
-    {
-     "item": "뉴욕 3대 지수",
-     "value": "다우 47,916.42(+0.43%) · S&P500 6,974.08(+1.17%) · 나스닥 23,448.50(+1.48%)",
-     "when": "12/16 마감",
-     "url": ""
-    }
-   ],
+   "sources": [],
    "tags": [
     "마이크론",
     "애플",
@@ -291,7 +375,7 @@
     "카드 5 — 담보가 있는 쪽이 먼저 간다(이번 주 체크 3)"
    ],
    "evidence": {
-    "image": "assets/cards/2026-12-17-01.jpg",
+    "image": "assets/evidence/2026-12-17-3c39b9.png",
     "caption": "카드 1 — 뉴스1·CNBC 미 10년물 4.895% 화면 캡처",
     "source": "뉴스1·CNBC (2026.12.17 05:27)",
     "highlight": "미 10년물 4.895%"
